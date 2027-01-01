@@ -1,5 +1,10 @@
 # DigitInk · Handwritten Digit Recognition
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://digitink-ondercoskun.streamlit.app/)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![Accuracy](https://img.shields.io/badge/Accuracy-98.61%25-success)
+
 Draw a digit with your mouse or finger and see the 64 pixels the CNN uses to classify it. The app shows the three most likely digits and their model scores.
 
 ![DigitInk prediction screen](app.png)
@@ -23,8 +28,6 @@ Use Python 3.12 on Linux or Windows in a fresh virtual environment.
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
-
-Keep ui/index.html and model.keras alongside app.py in their existing layout. The drawing is cropped and downsampled in the browser. The app sends 64 normalized pixel values to the Streamlit server for inference.
 
 ## Deploy
 
